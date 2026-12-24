@@ -1,0 +1,46 @@
+name: Formshift
+author: Local build
+punchline: Turn into a minion, enemy, NPC, or mount on your client.
+description: |
+  Search the game's minions, enemies, NPCs, and mounts, then wear that form on your character.
+  The change stays on your client. Other players still see your real character.
+  Revert puts your own look back.
+  Creature animations can be played from the Animations tab.
+  The Animator tab lets you pose bones, record keyframes, and play a custom animation.
+  Commands: /formshift
+assembly_version: 0.2.6.0
+testing_assembly_version: 0.2.6.0
+dalamud_api_level: 15
+applicable_version: any
+load_required_state: 0
+load_sync: false
+can_unload_async: false
+categories:
+  - utility
+tags:
+  - roleplay
+  - transform
+  - minion
+  - npc
+changelog: |
+  0.2.6
+  - Opening the Animator tab no longer turns off Sit hold or move-cancel.
+  0.2.5
+  - Fox Kit can sit, hold the seated pose, and return to its normal animations when you move.
+  0.2.4
+  - Revert restores your own race, gender, face, and clothing.
+  0.2.3
+  - Pose sliders now move the form, and Delete removes a keyframe.
+  0.2.2
+  - Transform writes the new model before redrawing, so minion and enemy forms appear again.
+  0.2.1
+  - Transform no longer resets the character first, and animator hooks only run while posing.
+  0.2.0
+  - Added an in-game Animator tab for posing bones, recording keyframes, and playing custom animations.
+  0.1.1
+  - Loop now follows the checkbox. Unchecked plays the animation once.
+  - Minions, mounts, and matching enemies or NPCs show their game icons.
+  0.1.0
+  - Search minions, enemies, NPCs, and mounts.
+  - Transform your character and revert to your own look.
+  - Play that form's idle, movement, and special animations.

@@ -1,0 +1,9 @@
+plugin/bin/
+plugin/obj/
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+tools/
