@@ -1,0 +1,27 @@
+[
+  {
+    "Author": "Sleepynado",
+    "Name": "Formshift",
+    "Punchline": "Turn into a minion, enemy, NPC, or mount on your client.",
+    "Description": "Search the game's minions, enemies, NPCs, and mounts, then wear that form on your character.\nThe change stays on your client. Other players still see your real character.\nRevert puts your own look back.\nCreature animations can be played from the Animations tab.\nThe Animator tab lets you pose bones, record keyframes, and play a custom animation.\nCommands: /formshift",
+    "Changelog": "0.2.6\n- Opening the Animator tab no longer turns off Sit hold or move-cancel.\n0.2.5\n- Fox Kit can sit, hold the seated pose, and return to its normal animations when you move.\n0.2.4\n- Revert restores your own race, gender, face, and clothing.\n0.2.3\n- Pose sliders now move the form, and Delete removes a keyframe.\n0.2.2\n- Transform writes the new model before redrawing, so minion and enemy forms appear again.\n0.2.1\n- Transform no longer resets the character first, and animator hooks only run while posing.\n0.2.0\n- Added an in-game Animator tab for posing bones, recording keyframes, and playing custom animations.\n0.1.1\n- Loop now follows the checkbox. Unchecked plays the animation once.\n- Minions, mounts, and matching enemies or NPCs show their game icons.\n0.1.0\n- Search minions, enemies, NPCs, and mounts.\n- Transform your character and revert to your own look.\n- Play that form's idle, movement, and special animations.",
+    "InternalName": "Formshift",
+    "AssemblyVersion": "0.2.6.0",
+    "RepoUrl": "https://github.com/Sleepynado/Formshift",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "roleplay",
+      "transform",
+      "minion",
+      "npc"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798136701,
+    "DownloadLinkInstall": "https://github.com/Sleepynado/Formshift/raw/main/plugins/Formshift/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Sleepynado/Formshift/raw/main/plugins/Formshift/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Sleepynado/Formshift/raw/main/plugins/Formshift/latest.zip"
+  }
+]

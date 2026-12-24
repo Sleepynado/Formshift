@@ -6,7 +6,19 @@ The change stays on your screen. Other players still see your real character. Re
 
 ## Install
 
-This is not in the official plugin list. Dalamud can still load it as a dev plugin.
+This is not in the official plugin list. Add it as a custom Dalamud repository.
+
+1. In game, open `/xlsettings`, then **Experimental**.
+2. Under **Custom Plugin Repositories**, paste this link, click **+**, then save:
+
+   `https://raw.githubusercontent.com/Sleepynado/Formshift/main/pluginmaster.json`
+
+3. Open `/xlplugins`, find **Formshift**, and install it.
+4. Open it with `/formshift`.
+
+The plugin targets Dalamud API 15.
+
+## Local install
 
 1. Install the [.NET 10 SDK](https://dotnet.microsoft.com/download).
 2. From this folder, run `.\build.ps1`.
@@ -18,9 +30,7 @@ This is not in the official plugin list. Dalamud can still load it as a dev plug
    Use the full path printed by the build script. The folder must contain `Formshift.dll` and `Formshift.json`.
 5. Save settings, open `/xlplugins`, and enable Formshift.
 
-The plugin targets Dalamud API 15. After you rebuild, disable and enable the plugin, or restart the game.
-
-Open it with `/formshift`.
+After you rebuild, disable and enable the plugin, or restart the game.
 
 ## Use
 

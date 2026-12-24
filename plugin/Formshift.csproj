@@ -9,7 +9,7 @@
     <FileVersion>0.2.6.0</FileVersion>
     <AssemblyName>Formshift</AssemblyName>
     <RootNamespace>Formshift</RootNamespace>
-    <Authors>Local build</Authors>
+    <Authors>Sleepynado</Authors>
     <Description>Transform your character into a minion, enemy, NPC, or mount on your client, and pose custom animations.</Description>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <ProduceReferenceAssembly>false</ProduceReferenceAssembly>

@@ -12,6 +12,12 @@ foreach ($needed in @("Formshift.dll", "Formshift.json")) {
     }
 }
 
+$publishDir = Join-Path $PSScriptRoot "plugins\Formshift"
+New-Item -ItemType Directory -Force -Path $publishDir | Out-Null
+Copy-Item (Join-Path $pluginOut "Formshift\latest.zip") (Join-Path $publishDir "latest.zip") -Force
+
 Write-Host ""
+Write-Host "Dalamud plugin package:"
+Write-Host (Resolve-Path (Join-Path $publishDir "latest.zip"))
 Write-Host "Dalamud dev plugin folder:"
 Write-Host (Resolve-Path $pluginOut)
